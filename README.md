@@ -1,5 +1,5 @@
 # Local_RAG_Agent
-A fully local Retrieval-Augmented Generation (RAG) application powered by Ollama and Streamlit. This application allows you to upload PDF documents, store them in a local vector database, and query them using a local AI model—all without relying on external APIs.
+A fully local Retrieval-Augmented Generation (RAG) application powered by Ollama and Streamlit. This application allows you to upload PDF documents, store them in a local vector database, and query them using a local AI model, all without relying on external APIs.
 
 ## 📋 Prerequisites
 
